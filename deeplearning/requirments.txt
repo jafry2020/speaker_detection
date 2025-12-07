@@ -1,0 +1,8 @@
+librosa
+numpy 
+pandas 
+tensorflow 
+scikit-learn
+resampy
+customtkinter
+sounddevice
